@@ -774,7 +774,7 @@ ul.data li.item:last-child {
 	border-color: #ddd;
 }
 /* .bitnav-arrow: font-size bump shelved 2026-08-24 - grew the whole button
-   without actually reading any clearer. Lester's headed toward proper
+   without actually reading any clearer. The plan is proper
    day/week/month icons with a big blue arrow attached instead of trying to
    fix the plain «/» glyph - .bitnav-arrow stays in the markup as the hook
    for that, just unstyled for now. */

@@ -1,7 +1,6 @@
 # Themes Package — Reference Manual
 
-How the package actually works today. For the history of *why* — decisions, bugs found, wrong
-turns — see `CLAUDE.md`'s dated session log instead; this file only tracks current behaviour.
+How the package actually works today. This file only tracks current behaviour.
 
 ## Top navbar menu
 
@@ -225,4 +224,4 @@ file resolves (adding/removing an override, adding a new symlinked tier like thi
 A dropdown colour regression and a `pkg_`-prefixed icon oversizing issue, both surfaced by the
 colourstrap theme's retirement, remain deliberately deferred — the site theme overrides
 accumulated over time likely have their own reasons that need untangling before a general
-"spring clean" pass is worth attempting. See `CLAUDE.md` for the incident history.
+"spring clean" pass is worth attempting.
