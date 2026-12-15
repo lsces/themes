@@ -321,3 +321,10 @@ hr.rule	{ height:2px; border:1px; margin:2px 5px; overflow:visible; color:#000; 
 .video-fill{position:fixed;top:0;left:0;width:100vw !important;height:100vh !important;max-width:none !important;max-height:none !important;z-index:9999;background:#000;}
 .video-fill-page,.video-fill-page body{overflow:hidden !important;}
 .video-fullscreen[hidden]{display:none !important;}
+
+/* Layer map (z-index). FancyZoom sets its own levels inline (zoom box 499, caption 501, spinner 525), so anything
+   it has to open above must sit below 499. Bootstrap's modal (1050) and backdrop (1040) are brought down to match.
+   page content < 440 backdrop < 450 modal < 499 FancyZoom < 1000 top bar, menus and the fisheyemedia extras panel
+   < 2000 full-screen viewers that bring their own lightbox (the extras picture viewer) < 9999 dropdowns */
+.modal-backdrop {z-index:440;}
+.modal {z-index:450;}
